@@ -5,6 +5,7 @@
         //Variables();
         //DataTypes();
         //NumericTypes();
-        StringTypes();
+        //StringTypes();
+        SalesReport();
     }
 }
