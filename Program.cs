@@ -8,6 +8,7 @@
         //StringTypes();
         //SalesReport();
         //SalaryCalculator();
-        ManageDateTime();
+        //ManageDateTime();
+        DaysOfLife();
     }
 }
