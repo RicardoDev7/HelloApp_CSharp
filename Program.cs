@@ -6,6 +6,7 @@
         //DataTypes();
         //NumericTypes();
         //StringTypes();
-        SalesReport();
+        //SalesReport();
+        SalaryCalculator();
     }
 }
