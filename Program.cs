@@ -9,6 +9,7 @@
         //SalesReport();
         //SalaryCalculator();
         //ManageDateTime();
-        DaysOfLife();
+        //DaysOfLife();
+        DaysUntilNextBirthday();
     }
 }
