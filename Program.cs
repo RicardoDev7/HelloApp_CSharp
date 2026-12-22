@@ -11,6 +11,7 @@
         //ManageDateTime();
         //DaysOfLife();
         //DaysUntilNextBirthday();
-        TypeDifference();
+        //TypeDifference();
+        HandleNullables();
     }
 }
