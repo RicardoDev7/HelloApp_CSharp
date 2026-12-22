@@ -8,6 +8,9 @@
         //StringTypes();
         //SalesReport();
         //SalaryCalculator();
+        //ManageDateTime();
+        //DaysOfLife();
+        //DaysUntilNextBirthday();
         TypeDifference();
     }
 }
