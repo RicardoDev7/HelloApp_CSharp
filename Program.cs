@@ -7,6 +7,7 @@
         //NumericTypes();
         //StringTypes();
         //SalesReport();
-        SalaryCalculator();
+        //SalaryCalculator();
+        TypeDifference();
     }
 }
