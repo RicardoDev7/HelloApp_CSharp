@@ -2,9 +2,17 @@
 {
     static void InventoryManager()
     {
-        string[] products = ["Monitor", "Mouse", "Teclado"];
-        int[] stock = [10, 25, 30];
-        decimal[] prices = [250.50m, 20.50m, 45.00m];
+        /*
+         * Ejercicio
+         * Mostrar el inventario actualizado después de cada compra
+         * Crear un menú con las opciones de:
+         *  1. Comprar Productos
+         *  2. Salir
+         */
+
+        string[] products = ["Laptop", "Mouse", "Teclado", "Monitor", "Impresora"];
+        int[] stock = [10, 25, 15, 8, 5];
+        decimal[] prices = [750.50m, 20.50m, 45.00m, 200.99m, 150.00m];
 
         Console.WriteLine($"*****Inventario de Productos*****\n\n" +
             $"Productos: \n" +
